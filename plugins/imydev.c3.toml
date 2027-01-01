@@ -1,0 +1,6 @@
+repository = "https://github.com/IMYdev/openidea-c3"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/IMYdev/openidea-c3/releases/download/v0.1.0/imydev.c3-0.1.0.oiplugin"
+sha256 = "aa8a5e5e08796622d2f70e6423a2945f12798bd3d473c883fbbba7acd508905a"
